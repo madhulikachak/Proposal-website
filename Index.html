@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Shwetank ❤️</title>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Comic Sans MS', cursive;
+        background: linear-gradient(180deg, #ffe4ec, #fff7f9);
+        overflow-x: hidden;
+        text-align: center;
+    }
+    h1 {
+        font-size: 2.5em;
+        color: #ff6fa5;
+        margin-top: 80px;
+        animation: fadeIn 2s ease-in-out;
+    }
+    p {
+        color: #555;
+        font-size: 1.2em;
+        max-width: 600px;
+        margin: auto;
+    }
+    .memories {
+        margin-top: 50px;
+    }
+    .photo {
+        width: 200px;
+        height: 250px;
+        border-radius: 20px;
+        margin: 15px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        object-fit: cover;
+    }
+    .proposal {
+        margin-top: 50px;
+        font-size: 2em;
+        color: #ff6fa5;
+        font-weight: bold;
+    }
+    .yes-btn {
+        background: #ff6fa5;
+        border: none;
+        color: white;
+        font-size: 1.5em;
+        padding: 10px 30px;
+        border-radius: 30px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    .yes-btn:hover {
+        background: #ff4f85;
+    }
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+    /* Heart animation */
+    .heart {
+        position: fixed;
+        color: #ff6fa5;
+        font-size: 20px;
+        animation: fall 5s linear infinite;
+    }
+    @keyframes fall {
+        0% { transform: translateY(-10%); opacity: 1; }
+        100% { transform: translateY(110vh); opacity: 0; }
+    }
+</style>
+</head>
+<body>
+
+<!-- Background Music -->
+<audio autoplay loop>
+    <source src="https://www.bensound.com/bensound-music/bensound-romantic.mp3" type="audio/mpeg">
+</audio>
+
+<h1>Hi Shwetank ❤️</h1>
+<p>You make my world brighter every single day.  
+Here’s a little something just for you…</p>
+
+<div class="memories">
+    <!-- Replace this link with your real photo URL -->
+    <img src="https://via.placeholder.com/200x250.png?text=Us+Together" class="photo">
+    <img src="https://via.placeholder.com/200x250.png?text=Memory+2" class="photo">
+    <img src="https://via.placeholder.com/200x250.png?text=Memory+3" class="photo">
+</div>
+
+<div class="proposal">
+    Will you be mine forever? 💍
+</div>
+
+<button class="yes-btn" onclick="celebrate()">YES!</button>
+
+<script>
+    // Heart rain
+    function createHeart() {
+        const heart = document.createElement('div');
+        heart.classList.add('heart');
+        heart.style.left = Math.random() * 100 + 'vw';
+        heart.style.animationDuration = (Math.random() * 3 + 2) + 's';
+        heart.innerHTML = '💖';
+        document.body.appendChild(heart);
+        setTimeout(() => { heart.remove(); }, 5000);
+    }
+    setInterval(createHeart, 300);
+
+    // Celebration
+    function celebrate() {
+        alert("Yay! I love you Shwetank ❤️");
+        for (let i = 0; i < 50; i++) {
+            const confetti = document.createElement('div');
+            confetti.innerHTML = '✨';
+            confetti.style.position = 'fixed';
+            confetti.style.left = Math.random() * 100 + 'vw';
+            confetti.style.top = Math.random() * 100 + 'vh';
+            confetti.style.fontSize = '20px';
+            confetti.style.animation = 'fall 3s linear';
+            document.body.appendChild(confetti);
+            setTimeout(() => confetti.remove(), 3000);
+        }
+    }
+</script>
+
+</body>
+</html>￼Enter
